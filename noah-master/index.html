@@ -21,7 +21,7 @@
 	<meta name="twitter:card" content="" />
 
 	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
-	<link rel="shortcut icon" href="favicon.ico">
+	<link rel="shortcut icon" href="noah-master/favicon.ico">
 
 	<link href="https://fonts.googleapis.com/css?family=Karla:400,700" rel="stylesheet">
 	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
@@ -40,6 +40,25 @@
 
 	<link rel="stylesheet" href="css/style.css">
 
+	<!-- 국문 가독성 및 볼드·줄간격 보정 스타일 -->
+	<style>
+		.work-entry .desc p,
+		#colorlib-about .desc p {
+			word-break: keep-all;
+			line-height: 1.8;
+		}
+		.work-entry .desc p strong.project-lead {
+			display: block;
+			font-size: 17px;
+			color: #111111;
+			margin-bottom: 10px;
+			line-height: 1.5;
+		}
+		.work-entry .desc p strong {
+			color: #222222;
+			font-weight: 700;
+		}
+	</style>
 
 	<!-- Modernizr JS -->
 	<script src="js/modernizr-2.6.2.min.js"></script>
@@ -67,7 +86,7 @@
 					<div class="col-md-12">
 						<ul>
 							<li class="active"><a href="index.html">Hero Section</a></li>
-                                                                                    <li><a href="about.html">About Me</a></li>
+							<li><a href="about.html">About Me</a></li>
 							<li><a href="work.html">Projects & Achievements</a></li>
 							<li><a href="contact.html">Contact / Footer</a></li>
 						</ul>
@@ -137,9 +156,10 @@
 								<div class="rotate">
 									<h2 class="heading">About</h2>
 								</div>
-								<p>10년 이상의 이커머스 업계 경험을 바탕으로, 데이터 기반의 물류 전략과 배송 서비스를 설계합니다.
-
-주문 패턴, 출고 리드타임, 반품률 등 이커머스의 방대한 운영 데이터를 분석해 비즈니스 성장에 최적화된 물류 솔루션을 컨설팅합니다. 현재는 이커머스 배송 서비스 설계팀을 총괄하며, 고객 경험을 극대화하는 동시에 운영 효율과 비용 구조를 혁신하는 엔드투엔드(End-to-End) 물류 프로세스를 구축하고 있습니다.</p>
+								<p>
+									<strong>10년 이상의 이커머스 업계 경험</strong>을 바탕으로, 데이터 기반의 물류 전략과 배송 서비스를 설계합니다.<br><br>
+									주문 패턴, 출고 리드타임, 반품률 등 이커머스의 방대한 운영 데이터를 분석해 비즈니스 성장에 최적화된 물류 솔루션을 컨설팅합니다. 현재는 이커머스 배송 서비스 설계팀을 총괄하며, 고객 경험을 극대화하는 동시에 운영 효율과 비용 구조를 혁신하는 <strong>엔드투엔드(End-to-End) 물류 프로세스</strong>를 구축하고 있습니다.
+								</p>
 								<p class="colorlib-social-icons">
 									<a href="#"><i class="icon-facebook4"></i></a>
 									<a href="#"><i class="icon-twitter3"></i></a>
@@ -153,86 +173,17 @@
 				</div>
 			</div>
 		</div>
-		<div id="colorlib-services">
-			<div class="container">
-				<div class="row text-center">
-					<h2 class="bold">Services</h2>
-				</div>
-				<div class="row">
-					<div class="col-md-12">
-						<div class="services-flex">
-							<div class="one-third">
-								<div class="row">
-									<div class="col-md-12 col-md-offset-0 animate-box intro-heading">
-										<span>My Services</span>
-										<h2>Here Are Some of My Skills</h2>
-									</div>
-								</div>
-								<div class="row">
-									<div class="col-md-12">
-										<div class="rotate">
-											<h2 class="heading">Services</h2>
-										</div>
-									</div>
-									<div class="col-md-6">
-										<div class="services animate-box">
-											<h3>1 - Graphic Design</h3>
-											<ul>
-												<li>UI Design</li>
-												<li>Website &amp; Digital Design</li>
-												<li>Brading &amp; Visual Identity</li>
-												<li>Print Design</li>
-											</ul>
-										</div>
-										<div class="services animate-box">
-											<h3>3 - Front End Development</h3>
-											<ul>
-												<li>HTML / CSS</li>
-												<li>JS &amp; Jquery Startup</li>
-												<li>WordPress</li>
-												<li>Jomla</li>
-											</ul>
-										</div>
-									</div>
-									<div class="col-md-6">
-										<div class="services animate-box">
-											<h3>2 - Illustration</h3>
-											<ul>
-												<li>Editorial</li>
-												<li>Narrative</li>
-												<li>Motion Graphics</li>
-												<li>Animation</li>
-												<li>Visual Effects</li>
-											</ul>
-										</div>
-										<div class="services animate-box">
-											<h3>4 - Web Marketing</h3>
-											<ul>
-												<li>Sales Marketing</li>
-												<li>Invoice</li>
-												<li>eCommerce</li>
-											</ul>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="one-forth services-img" style="background-image: url(images/services-img-1.jpg);">
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
+		
 
 		<div id="colorlib-work">
 			<div class="container">
 				<div class="row text-center">
-					<h2 class="bold">Works</h2>
+					<h2 class="bold">Projects Achievements</h2>
 				</div>
 				<div class="row">
 					<div class="col-md-12 col-md-offset-0 text-center animate-box intro-heading">
 						<span>Portfolio</span>
-						<h2>Done Projects</h2>
+						<h2>Projects and Achievements</h2>
 					</div>
 				</div>
 				<div class="row">
@@ -243,262 +194,120 @@
 					</div>
 				</div>
 				<div class="row">
+					<!-- 01 / 물류 최적화 -->
 					<div class="col-md-12">
 						<div class="work-entry animate-box">
 							<a href="work.html" class="work-img" style="background-image: url(images/work-1.jpg);">
 								<div class="display-t">
 									<div class="work-name">
-										<h2>Pursuing Best</h2>
+										<h2>물류 최적화</h2>
 									</div>
 								</div>
 							</a>
-							<div class="col-md-4 col-md-offset-4">
+							<div class="col-md-6 col-md-offset-3">
 								<div class="desc">
-									<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+									<p>
+										<strong class="project-lead">대형 이커머스 풀필먼트 센터 내 작업 동선 및 미들·라스트 마일 라우팅 최적화</strong>
+										대량 SKU 환경에 맞춘 <strong>피킹·패킹(Picking &amp; Packing)</strong> 및 출고 스테이징 동선을 재설계하여 센터 내 리드타임을 단축하고,<br>
+										허브 간 <strong>간선 운송(Middle-Mile)</strong>부터 최종 <strong>권역 배송(Last-Mile)</strong>까지 끊김 없는(Seamless) 물류 파이프라인을 구축했습니다.
+									</p>
 									<p class="read"><a href="#">View details</a></p>
 								</div>
 							</div>
 						</div>
 					</div>
+
+					<!-- 02 / AI CS센터 -->
 					<div class="col-md-12">
 						<div class="work-entry animate-box">
 							<a href="work.html" class="work-img" style="background-image: url(images/work-2.jpg);">
 								<div class="display-t">
 									<div class="work-name">
-										<h2>Coordinates</h2>
+										<h2>AI CS센터</h2>
 									</div>
 								</div>
 							</a>
-							<div class="col-md-4 col-md-offset-4">
+							<div class="col-md-6 col-md-offset-3">
 								<div class="desc">
-									<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+									<p>
+										<strong class="project-lead">AI 기반 옴니채널 CS 자동화 및 VOC 데이터 파이프라인 구축</strong>
+										<strong>LLM·RAG 기반의 AI 상담 에이전트</strong>를 도입해 단순·반복 문의를 실시간으로 자동 응대(FCR)하고,<br>
+										상담 이력과 <strong>VOC 데이터를 자동 태깅·분석</strong>하여 상담원 평균 처리 시간(AHT)을 획기적으로 단축했습니다.
+									</p>
 									<p class="read"><a href="#">View Details</a></p>
 								</div>
 							</div>
 						</div>
 					</div>
+
+					<!-- 03 / 상품&주문 자동관리 -->
 					<div class="col-md-12">
 						<div class="work-entry animate-box">
 							<a href="work.html" class="work-img" style="background-image: url(images/work-3.jpg);">
 								<div class="display-t">
 									<div class="work-name">
-										<h2>Cristall</h2>
+										<h2>상품&amp;주문 자동관리</h2>
 									</div>
 								</div>
 							</a>
-							<div class="col-md-4 col-md-offset-4">
+							<div class="col-md-6 col-md-offset-3">
 								<div class="desc">
-									<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+									<p>
+										<strong class="project-lead">멀티채널 이커머스 상품관리(PIM) 및 MD 오퍼레이션 자동화</strong>
+										대량 SKU의 상품 등록·옵션 매핑·카테고리 분류부터 <strong>실시간 재고 동기화(Stock Sync)</strong> 및 다이내믹 프라이싱까지<br>
+										반복적인 <strong>MD 운영 워크플로우를 자동화</strong>하여 타임투마켓(Time-to-Market) 리드타임을 최소화했습니다.
+									</p>
 									<p class="read"><a href="#">View details</a></p>
 								</div>
 							</div>
 						</div>
 					</div>
+
+					<!-- 04 / AI 이커머스 생태계 구축 -->
 					<div class="col-md-12">
 						<div class="work-entry animate-box">
 							<a href="work.html" class="work-img" style="background-image: url(images/work-4.jpg);">
 								<div class="display-t">
 									<div class="work-name">
-										<h2>Black</h2>
+										<h2>AI 이커머스 생태계 구축</h2>
 									</div>
 								</div>
 							</a>
-							<div class="col-md-4 col-md-offset-4">
+							<div class="col-md-6 col-md-offset-3">
 								<div class="desc">
-									<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+									<p>
+										<strong class="project-lead">커머스·풀필먼트·CS를 하나로 잇는 엔드투엔드(End-to-End) 이커머스 생태계 설계</strong>
+										자사몰(D2C)과 오픈마켓 <strong>주문 데이터(OMS)</strong>, 풀필먼트 <strong>창고관리(WMS)</strong>, AI CS, 리텐션 마케팅을 유기적으로 통합한 데이터 파이프라인을 구축하여<br>
+										파편화된 이커머스 밸류체인을 <strong>단일 선순환 생태계</strong>로 연결했습니다.
+									</p>
 									<p class="read"><a href="#">View details</a></p>
 								</div>
 							</div>
 						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<div id="colorlib-blog">
-			<div class="container">
-				<div class="row text-center">
-					<h2 class="bold">Blog</h2>
-				</div>
-				<div class="row">
-					<div class="col-md-12 col-md-offset-0 text-center animate-box intro-heading">
-						<span>Blog</span>
-						<h2>Read Our Case</h2>
-					</div>
-				</div>
-				<div class="row">
-					<div class="col-md-12">
-						<div class="rotate">
-							<h2 class="heading">Our Blog</h2>
-						</div>
-					</div>
-				</div>
-				<div class="row animate-box">
-					<div class="owl-carousel1">
-						<div class="item">
-							<div class="col-md-12">
-								<div class="article">
-									<a href="blog.html" class="blog-img">
-										<img class="img-responsive" src="images/img-1.jpg" alt="html5 bootstrap by colorlib.com">
-										<div class="overlay"></div>
-										<div class="link">
-											<span class="read">Read more</span>
-										</div>
-									</a>
-									<div class="desc">
-										<span class="meta">15, Feb 2018</span>
-										<h2><a href="blog.html">A Japanese Constellation</a></h2>
-										<p>When she reached the first hills of the Italic Mountains, she had a last view back on the skyline of her hometown Bookmarksgrove</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="item">
-							<div class="col-md-12">
-								<div class="article">
-									<a href="blog.html" class="blog-img">
-										<img class="img-responsive" src="images/img-2.jpg" alt="html5 bootstrap by colorlib.com">
-										<div class="overlay"></div>
-										<div class="link">
-											<span class="read">Read more</span>
-										</div>
-									</a>
-									<div class="desc">
-										<span class="meta">15, Feb 2018</span>
-										<h2><a href="blog.html">A Japanese Constellation</a></h2>
-										<p>When she reached the first hills of the Italic Mountains, she had a last view back on the skyline of her hometown Bookmarksgrove</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="item">
-							<div class="col-md-12">
-								<div class="article">
-									<a href="blog.html" class="blog-img">
-										<img class="img-responsive" src="images/img-3.jpg" alt="html5 bootstrap by colorlib.com">
-										<div class="overlay"></div>
-										<div class="link">
-											<span class="read">Read more</span>
-										</div>
-									</a>
-									<div class="desc">
-										<span class="meta">15, Feb 2018</span>
-										<h2><a href="blog.html">A Japanese Constellation</a></h2>
-										<p>When she reached the first hills of the Italic Mountains, she had a last view back on the skyline of her hometown Bookmarksgrove</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<div id="colorlib-testimony">
-			<div class="container">
-				<div class="row text-center">
-					<h2 class="bold">Testimonies</h2>
-				</div>
-				<div class="row">
-					<div class="col-md-12 col-md-offset-0 text-center animate-box intro-heading">
-						<span>Testimonies</span>
-						<h2>Clients Says</h2>
-					</div>
-				</div>
-				<div class="row">
-					<div class="col-md-12">
-						<div class="rotate">
-							<h2 class="heading">Says</h2>
-						</div>
-					</div>
-				</div>
-				<div class="row animate-box">
-					<div class="owl-carousel">
-						<div class="item">
-							<div class="col-md-12 text-center">
-								<div class="testimony">
-									<blockquote>
-										<p>"A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
-										<span>" &mdash; George Brooks</span>
-									</blockquote>
-								</div>
-							</div>
-						</div>
-						<div class="item">
-							<div class="col-md-12 text-center">
-								<div class="testimony">
-									<blockquote>
-										<p>"Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic life One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the far World of Grammar.</p>
-										<span>" &mdash; Daniel Foster</span>
-									</blockquote>
-								</div>
-							</div>
-						</div>
-						<div class="item">
-							<div class="col-md-12 text-center">
-								<div class="testimony">
-									<blockquote>
-										<p>"When she reached the first hills of the Italic Mountains, she had a last view back on the skyline of her hometown Bookmarksgrove</p>
-										<span>" &mdash; Liam Jenkins</span>
-									</blockquote>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
+	
 		<footer>
 			<div id="footer">
 				<div class="container">
 					<div class="row">
 						<div class="col-md-4 col-pb-sm">
-							<div class="row">
-								<div class="col-md-10">
-									<h2>Let's Talk</h2>
-									<p>A small river named Duden flows by their place and supplies.</p>
-									<p><a href="#">noah@info.com</a></p>
-									<p class="colorlib-social-icons">
-										<a href="#"><i class="icon-facebook4"></i></a>
-										<a href="#"><i class="icon-twitter3"></i></a>
-										<a href="#"><i class="icon-googleplus"></i></a>
-										<a href="#"><i class="icon-dribbble2"></i></a>
-									</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-pb-sm">
-							<h2>Latest Blog</h2>
-							<div class="f-entry">
-								<a href="#" class="featured-img" style="background-image: url(images/img-1.jpg);"></a>
-								<div class="desc">
-									<span>February 15, 2018</span>
-									<h3><a href="#">Art Gallery in Japan</a></h3>
-								</div>
-							</div>
-							<div class="f-entry">
-								<a href="#" class="featured-img" style="background-image: url(images/img-2.jpg);"></a>
-								<div class="desc">
-									<span>February 9, 2018</span>
-									<h3><a href="#">A Japanese Constellation</a></h3>
-								</div>
-							</div>
-							<div class="f-entry">
-								<a href="#" class="featured-img" style="background-image: url(images/img-3.jpg);"></a>
-								<div class="desc">
-									<span>February 15, 2018</span>
-									<h3><a href="#">Road Trip</a></h3>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-pb-sm">
-							<h2>Newsletter</h2>
-							<p>A small river named Duden flows by their place and supplies it with the necessary regelialia</p>
-							<div class="subscribe text-center">
-								<div class="form-group">
-									<input type="text" class="form-control text-center" placeholder="Enter Email address">
-									<input type="submit" value="Subscribe" class="btn btn-primary btn-custom">
+	<div class="row">
+		<div class="col-md-10">
+			<h2>Let's Talk</h2>
+			<p>
+				풀필먼트·물류 동선 최적화, AI CS 자동화, 상품·주문 관리 자동화, 그리고 이커머스 융합 생태계 구축에 관한 협업과 대화를 언제든 환영합니다.
+			</p>
+			<p>
+				<strong>Email:</strong> <a href="https://naver.com">overdose1980@naver.com</a><br>
+				<strong>Instagram:</strong> <a href="https://instagram.com/overdose_nextlevel" target="_blank" rel="noopener noreferrer">@overdose_nextlevel</a>
+			</p>
+			<p class="colorlib-social-icons">
+				<a href="mailto:overdose1980@naver.com" aria-label="Email"><i class="icon-envelope"></i></a>
+				<a href="https://instagram.com/overdose_nextlevel" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="icon-instagram"></i></a>
+			</p>
+		</div>
+	</div>
+</div>
+						
 								</div>
 							</div>
 						</div>
@@ -521,7 +330,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 	<!-- jQuery -->
 	<script src="js/jquery.min.js"></script>
 	<!-- jQuery Easing -->
-	<script js/jquery.easing.1.3.js"></script>
+	<script src="js/jquery.easing.1.3.js"></script>
 	<!-- Bootstrap -->
 	<script src="js/bootstrap.min.js"></script>
 	<!-- Waypoints -->
